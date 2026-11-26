@@ -21,7 +21,7 @@ namespace Tyuiu.SelivonenkoYuA.Sprint2.Task0.V5
             Console.WriteLine("* УСЛОВИЕ                                                                 *");
             Console.WriteLine("* Написать программу из операций сравнений (==, !=, <, >, <=, >=          *");
             Console.WriteLine("* и арифметических выражений, которая вернет логическую последовательност *");
-            Console.WriteLine("* (False, True, True, True, False, True), при x = 105, y = 22             *");
+            Console.WriteLine("* (False, True, True, False, True, True), при x = 105, y = 22             *");
             Console.WriteLine("***************************************************************************");
             Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ                                                         *");
             Console.WriteLine("***************************************************************************");

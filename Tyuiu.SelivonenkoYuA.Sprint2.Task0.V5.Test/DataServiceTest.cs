@@ -16,7 +16,7 @@ namespace Tyuiu.SelivonenkoYuA.Sprint2.Task0.V5.Test
 
             bool[] res = ds.GetCompareOperations(x, y);
 
-            bool[] wait = new bool[6] { false, true, true, true, false, true };
+            bool[] wait = new bool[6] { false, true, true, false, true, true };
 
             CollectionAssert.AreEqual(wait, res);
         }
