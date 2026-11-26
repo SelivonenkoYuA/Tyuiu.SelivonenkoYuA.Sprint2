@@ -1,5 +1,4 @@
-﻿using System;
-using tyuiu.cources.programming.interfaces.Sprint2;
+﻿using tyuiu.cources.programming.interfaces.Sprint2;
 
 namespace Tyuiu.SelivonenkoYuA.Sprint2.Task5.V5.Lib
 {
@@ -12,34 +11,35 @@ namespace Tyuiu.SelivonenkoYuA.Sprint2.Task5.V5.Lib
             switch (value)
             {
                 case 6:
-                    res = "Шестёрка";
+                    res = "шестерка";
                     break;
                 case 7:
-                    res = "Семёрка";
+                    res = "семерка";
                     break;
                 case 8:
-                    res = "Восьмёрка";
+                    res = "восьмерка";
                     break;
                 case 9:
-                    res = "Девятка";
+                    res = "девятка";
                     break;
                 case 10:
-                    res = "Десятка";
+                    res = "десятка";
                     break;
                 case 11:
-                    res = "Валет";
+                    res = "валет";
                     break;
                 case 12:
-                    res = "Дама";
+                    res = "дама";
                     break;
                 case 13:
-                    res = "Король";
+                    res = "король";
                     break;
                 case 14:
-                    res = "Туз";
+                    res = "туз";
                     break;
                 default:
-                    throw new ArgumentException($"Номер карты должен быть от 6 до 14. Значение {value}");
+                    res = "неверный номер карты";
+                    break;
             }
 
             return res;

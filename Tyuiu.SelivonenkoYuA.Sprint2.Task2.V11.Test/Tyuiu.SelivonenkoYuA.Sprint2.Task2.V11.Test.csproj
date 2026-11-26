@@ -12,10 +12,4 @@
     <ProjectReference Include="..\Tyuiu.SelivonenkoYuA.Sprint2.Task2.V11.Lib\Tyuiu.SelivonenkoYuA.Sprint2.Task2.V11.Lib.csproj" />
   </ItemGroup>
 
-  <ItemGroup>
-    <Reference Include="tyuiu.cources.programming.interfaces">
-      <HintPath>..\..\..\..\Downloads\tyuiu.cources.programming.interfaces.dll</HintPath>
-    </Reference>
-  </ItemGroup>
-
 </Project>

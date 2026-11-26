@@ -1,4 +1,4 @@
-﻿using System;
+using System;
 using Tyuiu.SelivonenkoYuA.Sprint2.Task1.V8.Lib;
 
 namespace Tyuiu.SelivonenkoYuA.Sprint2.Task1.V8
@@ -12,19 +12,19 @@ namespace Tyuiu.SelivonenkoYuA.Sprint2.Task1.V8
             Console.Title = "Спринт #2 | Выполнил: Селивоненко Ю. А. | ИСПБ 26 1";
 
             Console.WriteLine("***************************************************************************");
-            Console.WriteLine("* Спринт #2                                                               *");
-            Console.WriteLine("* Тема: Логические операции                                               *");
-            Console.WriteLine("* Задание #1                                                              *");
-            Console.WriteLine("* Вариант #8                                                              *");
-            Console.WriteLine("* Выполнил: Селивоненко Юлия | ИСПБ 26 1                                  *");
+            Console.WriteLine("* Спринт #                                                                *");
+            Console.WriteLine("* Тема: Логические операци                                                *");
+            Console.WriteLine("* Задание #                                                               *");
+            Console.WriteLine("* Вариант #                                                               *");
+            Console.WriteLine("* Выполнил: Селивоненко Юлия | ИСПБ 26                                    *");
             Console.WriteLine("***************************************************************************");
-            Console.WriteLine("* УСЛОВИЕ:                                                                *");
-            Console.WriteLine("* Написать программу из операций сравнений и логических операций,         *");
-            Console.WriteLine("* а также арифметических выражений, которая вернет логическую             *");
-            Console.WriteLine("* последовательность (True, False, True, False, False, False)             *");
-            Console.WriteLine("* при a = 15, b = 16, c = 14, d = 335                                     *");
+            Console.WriteLine("* УСЛОВИЕ                                                                 *");
+            Console.WriteLine("* Написать программу из операций сравнений и логических операций          *");
+            Console.WriteLine("* а также арифметических выражений, которая вернет логическу              *");
+            Console.WriteLine("* последовательность (True, False, True, False, False, False              *");
+            Console.WriteLine("* при a = 15, b = 16, c = 14, d = 33                                      *");
             Console.WriteLine("***************************************************************************");
-            Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ:                                                        *");
+            Console.WriteLine("* ИСХОДНЫЕ ДАННЫЕ                                                         *");
             Console.WriteLine("***************************************************************************");
 
             int a = 15;
@@ -38,7 +38,7 @@ namespace Tyuiu.SelivonenkoYuA.Sprint2.Task1.V8
             Console.WriteLine("d = " + d);
 
             Console.WriteLine("***************************************************************************");
-            Console.WriteLine("* РЕЗУЛЬТАТ:                                                              *");
+            Console.WriteLine("* РЕЗУЛЬТАТ                                                               *");
             Console.WriteLine("***************************************************************************");
 
             bool[] res = ds.GetLogicOperations(a, b, c, d);

@@ -1,25 +1,24 @@
-﻿using Microsoft.VisualStudio.TestTools.UnitTesting;   
-using Tyuiu.SelivonenkoYuA.Sprint2.Task0.V5.Lib;      // подключаем библиотеку с тестируемым классом DataService
+﻿using Microsoft.VisualStudio.TestTools.UnitTesting;
+using Tyuiu.SelivonenkoYuA.Sprint2.Task0.V5.Lib;
 
-namespace Tyuiu.SelivonenkoYuA.Sprint2.Task0.V5.Test   
-{                                                       
-    [TestClass]                                        
-    public class DataServiceTest                        // объявление тестового класса (public — чтобы фреймворк видел)
-    {                                                  
-        [TestMethod]                                    // атрибут: помечает метод как тестовый (void, без параметров)
-        public void ValidGetCompareOperations()         // сам тестовый метод, имя по конвенции "Valid..." = проверка корректных данных
-        {                                               
-            DataService ds = new DataService();         // создаём экземпляр тестируемого класса, через него будем вызывать метод
+namespace Tyuiu.SelivonenkoYuA.Sprint2.Task0.V5.Test
+{
+    [TestClass]
+    public class DataServiceTest
+    {
+        [TestMethod]
+        public void ValidGetCompareOperations()
+        {
+            DataService ds = new DataService();
 
-            int x = 105;                                // первое входное значение для теста
-            int y = 223;                                // второе входное значение для теста
+            int x = 105;
+            int y = 223;
 
-            bool[] res = new bool[6];                   // объявляем массив из 6 bool под результат (строка избыточна — ниже массив сразу перезапишется)
-            res = ds.GetCompareOperations(x, y);        // ВЫЗОВ тестируемого метода: передаём x=105, y=223, получаем массив из 6 результатов сравнений
+            bool[] res = ds.GetCompareOperations(x, y);
 
-            bool[] wait = new bool[6] { false, true, true, false, true, true };  // ОЖИДАЕМЫЙ результат (что должно вернуться). ⚠️ см. примечание ниже
+            bool[] wait = new bool[6] { false, true, true, true, false, true };
 
-            CollectionAssert.AreEqual(wait, res);       // ПРОВЕРКА: поэлементно сравниваем ожидаемый массив wait с фактическим res; если хоть один элемент не совпал — тест падает
-        }                                        
-    }           
-}                                                      
+            CollectionAssert.AreEqual(wait, res);
+        }
+    }
+}

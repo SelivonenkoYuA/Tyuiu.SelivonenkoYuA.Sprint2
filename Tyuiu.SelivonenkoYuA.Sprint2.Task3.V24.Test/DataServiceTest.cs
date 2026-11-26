@@ -7,17 +7,43 @@ namespace Tyuiu.SelivonenkoYuA.Sprint2.Task3.V24.Test
     public class DataServiceTest
     {
         [TestMethod]
-        public void ValidCondition1() // тестовый метод; имя "ValidCondition1" = проверка 1-й ветки условия
+        public void ValidCondition1()
         {
             DataService ds = new DataService();
-            // x = 2, попадает в 1-е условие (x > 0)
-            double x = 2;
-            double res = ds.Calculate(x); // ВЫЗОВ тестируемого метода: считаем значение функции от x=2
 
-            // Внимание! Значение 10.5 приблизительное. 
-            // После запуска программы посмотри точное значение и впиши сюда.
-            double wait = 10.5;
-            Assert.AreEqual(wait, res, 0.001);
+            double res = ds.Calculate(2);
+
+            Assert.AreEqual(60.357, res, 0.001);
+        }
+
+        [TestMethod]
+        public void ValidCondition2()
+        {
+            DataService ds = new DataService();
+
+            double res = ds.Calculate(0);
+
+            Assert.IsTrue(double.IsPositiveInfinity(res));
+        }
+
+        [TestMethod]
+        public void ValidCondition3()
+        {
+            DataService ds = new DataService();
+
+            double res = ds.Calculate(-1);
+
+            Assert.AreEqual(0.5, res, 0.001);
+        }
+
+        [TestMethod]
+        public void ValidCondition4()
+        {
+            DataService ds = new DataService();
+
+            double res = ds.Calculate(-30);
+
+            Assert.AreEqual(600.033, res, 0.001);
         }
     }
 }

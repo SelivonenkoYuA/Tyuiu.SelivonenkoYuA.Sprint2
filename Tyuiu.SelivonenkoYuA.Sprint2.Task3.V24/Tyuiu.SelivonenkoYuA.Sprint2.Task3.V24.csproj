@@ -1,4 +1,4 @@
-﻿<Project Sdk="Microsoft.NET.Sdk">
+<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
     <OutputType>Exe</OutputType>
@@ -9,13 +9,11 @@
 
   <ItemGroup>
     <ProjectReference Include="..\Tyuiu.SelivonenkoYuA.Sprint2.Task3.V24.Lib\Tyuiu.SelivonenkoYuA.Sprint2.Task3.V24.Lib.csproj" />
-    <ProjectReference Include="..\Tyuiu.SelivonenkoYuA.Sprint2.Task3.V25.Test\Tyuiu.SelivonenkoYuA.Sprint2.Task3.V24.Test.csproj" />
   </ItemGroup>
 
   <ItemGroup>
     <Reference Include="tyuiu.cources.programming.interfaces">
-      <HintPath>..\..\..\..\Downloads\tyuiu.cources.programming.interfaces.dll</HintPath>
+      <HintPath>..\tyuiu.cources.programming.interfaces.dll</HintPath>
     </Reference>
   </ItemGroup>
-
 </Project>
